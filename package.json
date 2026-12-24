@@ -1,0 +1,16 @@
+{
+  "name": "marmina-leaders",
+  "private": true,
+  "version": "1.0.0",
+  "description": "تطبيق قادة مجموعة مارمينا وأبي سيفين الكشفية",
+  "devDependencies": {
+    "@capacitor/android": "6.2.0",
+    "@capacitor/assets": "3.0.5",
+    "@capacitor/cli": "6.2.0",
+    "@capacitor/core": "6.2.0"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@fontsource/reem-kufi": "^5.3.1"
+  }
+}
