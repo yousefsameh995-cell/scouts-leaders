@@ -364,7 +364,15 @@ button:active{transform:scale(.97)}
   .sheet{border-radius:20px;max-width:640px;max-height:88vh;padding-bottom:22px}
   .sheet .grab{display:none}
   .toast{bottom:28px}
-  .auth{max-width:540px;margin:0 auto;padding-top:48px}
+  #app:has(> .auth){display:flex;align-items:center;justify-content:center;padding:32px}
+  .auth{grid-column:1/-1;flex:none;width:100%;max-width:1040px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:56px;row-gap:22px;align-items:center;padding:48px 56px;background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow)}
+  .auth>.letterhead{grid-column:1;grid-row:1;align-self:end}
+  .auth>.brand{grid-column:1;grid-row:2;align-self:start}
+  .auth>form,.auth>.form,.auth>.who-sw{grid-column:2}
+  .auth>form,.auth>.form{grid-row:1/3;align-self:center}
+  .auth>.sign{grid-column:1/-1;grid-row:3}
+  .auth .brand .logo{height:210px}
+  .auth .brand h1{font-size:30px}
   .kid-hero{max-width:760px}
   .podium{max-width:640px;width:100%;margin-inline:auto}
   .grid-wrap{max-width:100%}
